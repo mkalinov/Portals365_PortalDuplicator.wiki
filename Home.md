@@ -13,7 +13,10 @@ Please mind that schemes might need to be changed to fit crm/portal version.
 4. Adjust portal Web Bindings.
 5. Use Application tab in Dynamics 365 Admin Portal to select desirable portal
 
+![](https://github.com/mkalinov/Portals365_PortalDuplicator/blob/master/PortalDuplicator/Blob/Portals.JPG)
+
 **! Be aware !**
 
 Mind, since you deploy a portal with same website bindings the original portal will be down. Keeping a single Web Bindings entity per set of portals those represent different versions of same portal is a way prevent this situation. To switch between versions just switch website lookup value to portal of desirable version.
 
+![Multiple Website Bindings](https://github.com/mkalinov/Portals365_PortalDuplicator/blob/master/PortalDuplicator/Blob/ErrorImage.JPG)
